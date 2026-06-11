@@ -100,7 +100,13 @@ export const projects: Project[] = [
       "Use clearer post-signup learning loops.",
     ],
     tags: ["Product Marketing", "GTM", "Healthcare", "Positioning", "Validation"],
-    links: emptyLinks,
+    links: [
+      {
+        label: "View OHealth Submission",
+        href: "https://drive.google.com/drive/folders/1Yn2danymtkjjo8p79X8s2dRbgEYv72lU?usp=drive_link",
+        type: "evidence",
+      },
+    ],
     visualArtifacts: [
       {
         title: "Audience and trust-barrier map",
@@ -189,7 +195,13 @@ export const projects: Project[] = [
       "Strengthen proof assets for each buyer role.",
     ],
     tags: ["B2B Growth", "ICP", "Pipeline", "Sales Alignment", "GTM"],
-    links: emptyLinks,
+    links: [
+      {
+        label: "View BuildGuard Submission",
+        href: "https://docs.google.com/document/d/1Q6idBeSNrVh8D1AVSJmHyMLdCP0l1CnYxvHJdgX3pv4/edit?usp=drive_link",
+        type: "evidence",
+      },
+    ],
     visualArtifacts: [
       {
         title: "Buyer-committee map",
@@ -286,6 +298,11 @@ export const projects: Project[] = [
         href: "https://gomentum-website.vercel.app/",
         type: "live",
       },
+      {
+        label: "View Gomentum Submission",
+        href: "https://drive.google.com/drive/folders/1NJ9gWfxDlohpM55XFAWvNJ0bsUeloQ0m?usp=drive_link",
+        type: "evidence",
+      },
     ],
     visualArtifacts: [
       {
@@ -374,7 +391,13 @@ export const projects: Project[] = [
       "Strengthen post-crisis monitoring dashboards.",
     ],
     tags: ["Crisis Communication", "Brand Recovery", "Stakeholder Mapping", "Risk", "Messaging"],
-    links: emptyLinks,
+    links: [
+      {
+        label: "View TechiesMatch Submission",
+        href: "https://drive.google.com/drive/folders/1Tb1rLnmw2_zwhyHIlA2w9PdfMZU-7BRv?usp=drive_link",
+        type: "evidence",
+      },
+    ],
     visualArtifacts: [
       {
         title: "Stakeholder-risk map",
@@ -448,7 +471,13 @@ export const projects: Project[] = [
       "Connect the campaign idea to revenue logic and measurement.",
     ],
     tags: ["Campaign Strategy", "Commercial Learning", "Funnel", "Messaging", "Reflection"],
-    links: emptyLinks,
+    links: [
+      {
+        label: "View FreshNest Submission",
+        href: "https://drive.google.com/drive/folders/1MV5d1vN7Vkkvj6WwsUBu9teSa6sigr9d?usp=drive_link",
+        type: "evidence",
+      },
+    ],
     visualArtifacts: [
       {
         title: "Learning comparison",

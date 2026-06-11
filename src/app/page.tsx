@@ -67,8 +67,8 @@ export default function Home() {
   return (
     <>
       <section className="editorial-grid border-b border-line">
-        <div className="site-container py-20 md:py-28 lg:py-32">
-          <div className="grid gap-14 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+        <div className="site-container py-14 md:py-20 lg:py-24">
+          <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div>
               <p className="mb-5 text-xs font-bold uppercase tracking-[0.3em] text-accent">
                 Growth & Product Marketing Associate

@@ -87,7 +87,7 @@ npm audit --audit-level=moderate
 Set the production URL before deployment if the final Vercel/custom domain differs from the fallback:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://nsikak-menim-portfolio.vercel.app
+NEXT_PUBLIC_SITE_URL=https://nsikakmenim.vercel.app
 ```
 
 Recommended Vercel project name:

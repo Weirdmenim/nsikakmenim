@@ -18,7 +18,7 @@ export function ContactCTA() {
             <Button href="mailto:nemenim@gmail.com" variant="primary" className="border-white bg-white text-dark hover:border-accent-soft hover:bg-accent-soft">
               Email Nsikak
             </Button>
-            <Button href="https://www.linkedin.com/in/nsikak-menim-07b772415/" variant="outline" className="border-white/25 text-white hover:border-white hover:bg-white hover:text-dark">
+            <Button href="https://www.linkedin.com/in/nsikak-menim/" variant="outline" className="border-white/25 text-white hover:border-white hover:bg-white hover:text-dark">
               Connect on LinkedIn
             </Button>
             <Button href="/downloads/nsikak-menim-cv.pdf" variant="outline" className="border-white/25 text-white hover:border-white hover:bg-white hover:text-dark">

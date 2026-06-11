@@ -1,5 +1,5 @@
 {
-  "name": "nsikak-menim-portfolio-stage8-final-reviewed",
+  "name": "nsikak-menim-portfolio",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -25,7 +25,6 @@
   },
   "devDependencies": {
     "@types/node": "20.17.10",
-    "@types/prop-types": "^15.7.15",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
     "autoprefixer": "10.4.20",
@@ -33,9 +32,10 @@
     "eslint-config-next": "16.2.9",
     "postcss": "8.5.10",
     "tailwindcss": "3.4.17",
-    "typescript": "5.6.3"
+    "typescript": "5.6.3",
+    "@types/prop-types": "15.7.15"
   },
-  "description": "Stage 8 final reviewed portfolio build for Nsikak Menim with strict end-to-end QA, download verification, SEO, accessibility, route validation, and production-readiness fixes.",
+  "description": "Final corrected portfolio build for Nsikak Menim with corrected LinkedIn URL, final CV and portfolio PDFs, public evidence links, and full QA validation.",
   "overrides": {
     "postcss": "8.5.10"
   }

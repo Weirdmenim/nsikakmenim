@@ -13,7 +13,7 @@ export function Footer() {
           <div className="flex flex-col gap-2 text-sm text-secondary md:items-end">
             <p>Lagos, Nigeria</p>
             <a className="focus-ring hover:text-accent" href="mailto:nemenim@gmail.com">nemenim@gmail.com</a>
-            <NavLink className="focus-ring hover:text-accent" href="https://www.linkedin.com/in/nsikak-menim-07b772415/">LinkedIn</NavLink>
+            <NavLink className="focus-ring hover:text-accent" href="https://www.linkedin.com/in/nsikak-menim/">LinkedIn</NavLink>
           </div>
         </div>
         <div className="mt-10 border-t border-line pt-6 text-xs text-muted">

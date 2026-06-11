@@ -1,4 +1,4 @@
-const fallbackSiteUrl = "https://nsikak-menim-portfolio.vercel.app";
+const fallbackSiteUrl = "https://nsikakmenim.vercel.app";
 
 function normaliseSiteUrl(value: string) {
   return value.replace(/\/$/, "");
@@ -16,7 +16,7 @@ export const site = {
   url: siteUrl,
   location: "Lagos, Nigeria",
   email: "nemenim@gmail.com",
-  linkedIn: "https://www.linkedin.com/in/nsikak-menim-07b772415/",
+  linkedIn: "https://www.linkedin.com/in/nsikak-menim/",
   buildprize: "https://www.buildprize.org",
   ogImage: "/images/og/nsikak-menim-og.png",
   keywords: [
