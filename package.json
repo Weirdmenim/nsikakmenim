@@ -1,0 +1,42 @@
+{
+  "name": "nsikak-menim-portfolio-stage8-final-reviewed",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "validate:data": "node scripts/validate-projects.mjs",
+    "validate:content": "node scripts/validate-content.mjs",
+    "validate:routes": "node scripts/validate-routes.mjs",
+    "qa": "npm run validate:data && npm run validate:downloads && npm run validate:assets && npm run validate:links && npm run validate:content && npm run validate:ui && npm run validate:seo && npm run validate:accessibility && npm run lint && npm run build && npm run validate:routes && npm audit --audit-level=moderate",
+    "validate:assets": "node scripts/validate-assets.mjs",
+    "validate:ui": "node scripts/validate-ui.mjs",
+    "validate:downloads": "node scripts/validate-downloads.mjs",
+    "validate:links": "node scripts/validate-links.mjs",
+    "validate:seo": "node scripts/validate-seo.mjs",
+    "validate:accessibility": "node scripts/validate-accessibility.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.17.10",
+    "@types/prop-types": "^15.7.15",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "autoprefixer": "10.4.20",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.9",
+    "postcss": "8.5.10",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.6.3"
+  },
+  "description": "Stage 8 final reviewed portfolio build for Nsikak Menim with strict end-to-end QA, download verification, SEO, accessibility, route validation, and production-readiness fixes.",
+  "overrides": {
+    "postcss": "8.5.10"
+  }
+}

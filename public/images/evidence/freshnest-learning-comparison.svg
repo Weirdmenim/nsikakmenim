@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+    <title id="title">Learning comparison</title>
+    <desc id="desc">A development case linking creativity to commercial discipline.</desc>
+    
+    <rect x="0" y="0" width="1200" height="760" fill="#f7f5ef"/>
+    <rect x="44" y="44" width="1112" height="672" fill="#ffffff" stroke="#dedbd3" stroke-width="2"/>
+    <text x="80" y="98" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5" font-weight="700" fill="#9a7a38">FRESHNEST</text>
+    <text x="80" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#111111">Learning comparison</text>
+    <line x1="80" y1="184" x2="1120" y2="184" stroke="#dedbd3" stroke-width="2"/>
+    
+    <rect x="80" y="225" width="1040" height="350" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><rect x="115" y="290" width="290" height="170" rx="0" fill="#e8dfc8" stroke="#dedbd3" stroke-width="2"/><text x="139" y="325" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">WHAT I PROPOSED</text><text x="139" y="368" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Creative repositioning</text><text x="139" y="398" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">and campaign direction.</text><rect x="445" y="290" width="290" height="170" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="469" y="325" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">NEEDED IMPROVEMENT</text><text x="469" y="368" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Clearer link to demand,</text><text x="469" y="398" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">conversion, and revenue</text><text x="469" y="428" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">logic.</text><rect x="775" y="290" width="290" height="170" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="799" y="325" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">WHAT CHANGED</text><text x="799" y="368" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Stronger customer</text><text x="799" y="398" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">definition, funnel</text><text x="799" y="428" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">reasoning, and</text><text x="799" y="458" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">measurement.</text>
+    
+    <line x1="80" y1="650" x2="1120" y2="650" stroke="#dedbd3" stroke-width="2"/>
+    <text x="80" y="688" font-family="Inter, Arial, sans-serif" font-size="22" fill="#575757">A development case linking creativity to commercial discipline.</text>
+    
+    </svg>

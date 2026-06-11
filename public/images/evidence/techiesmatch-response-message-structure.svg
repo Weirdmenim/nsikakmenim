@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+    <title id="title">Response-message structure</title>
+    <desc id="desc">A message model for clear crisis communication.</desc>
+    
+    <rect x="0" y="0" width="1200" height="760" fill="#f7f5ef"/>
+    <rect x="44" y="44" width="1112" height="672" fill="#ffffff" stroke="#dedbd3" stroke-width="2"/>
+    <text x="80" y="98" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5" font-weight="700" fill="#9a7a38">TECHIESMATCH</text>
+    <text x="80" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#111111">Response-message structure</text>
+    <line x1="80" y1="184" x2="1120" y2="184" stroke="#dedbd3" stroke-width="2"/>
+    
+    <rect x="90" y="235" width="1020" height="315" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><rect x="130" y="310" width="205" height="140" rx="0" fill="#e8dfc8" stroke="#dedbd3" stroke-width="2"/><text x="154" y="345" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">ACKNOWLEDGE</text><text x="154" y="388" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Recognise the concern</text><text x="154" y="418" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">quickly.</text><rect x="375" y="310" width="205" height="140" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="399" y="345" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">EXPLAIN SAFELY</text><text x="399" y="388" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">State what is known</text><text x="399" y="418" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">without speculation.</text><rect x="620" y="310" width="205" height="140" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="644" y="345" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">STATE ACTION</text><text x="644" y="388" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Show what is being done.</text><rect x="865" y="310" width="205" height="140" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="889" y="345" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">UPDATE PATH</text><text x="889" y="388" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Tell users where to</text><text x="889" y="418" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">follow progress.</text>
+    
+    <line x1="80" y1="650" x2="1120" y2="650" stroke="#dedbd3" stroke-width="2"/>
+    <text x="80" y="688" font-family="Inter, Arial, sans-serif" font-size="22" fill="#575757">A message model for clear crisis communication.</text>
+    
+    </svg>

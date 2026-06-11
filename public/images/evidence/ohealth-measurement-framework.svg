@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+    <title id="title">Measurement framework</title>
+    <desc id="desc">Reach, trust, intent, and learning quality.</desc>
+    
+    <rect x="0" y="0" width="1200" height="760" fill="#f7f5ef"/>
+    <rect x="44" y="44" width="1112" height="672" fill="#ffffff" stroke="#dedbd3" stroke-width="2"/>
+    <text x="80" y="98" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5" font-weight="700" fill="#9a7a38">OHEALTH</text>
+    <text x="80" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#111111">Measurement framework</text>
+    <line x1="80" y1="184" x2="1120" y2="184" stroke="#dedbd3" stroke-width="2"/>
+    
+    <rect x="90" y="240" width="1020" height="260" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="130" y="290" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">MEASUREMENT LAYERS</text><rect x="130" y="330" width="205" height="110" rx="0" fill="#e8dfc8" stroke="#dedbd3" stroke-width="2"/><text x="154" y="365" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">REACH</text><text x="154" y="408" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Who sees the message.</text><rect x="375" y="330" width="205" height="110" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="399" y="365" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">TRUST SIGNAL</text><text x="399" y="408" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">What builds confidence.</text><rect x="620" y="330" width="205" height="110" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="644" y="365" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">INTENT</text><text x="644" y="408" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">Who shows interest.</text><rect x="865" y="330" width="205" height="110" rx="0" fill="#f1eee7" stroke="#dedbd3" stroke-width="2"/><text x="889" y="365" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#9a7a38">LEARNING</text><text x="889" y="408" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500" fill="#111111">What feedback improves.</text>
+    
+    <line x1="80" y1="650" x2="1120" y2="650" stroke="#dedbd3" stroke-width="2"/>
+    <text x="80" y="688" font-family="Inter, Arial, sans-serif" font-size="22" fill="#575757">Reach, trust, intent, and learning quality.</text>
+    
+    </svg>

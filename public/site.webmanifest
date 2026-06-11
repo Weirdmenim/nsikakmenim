@@ -1,0 +1,17 @@
+{
+  "name": "Nsikak Menim Portfolio",
+  "short_name": "Nsikak Menim",
+  "description": "Growth and Product Marketing portfolio of Nsikak Menim.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#151515",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
